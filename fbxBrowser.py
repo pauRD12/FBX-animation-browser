@@ -3,7 +3,7 @@ from PySide2 import QtCore, QtGui, QtWidgets
 
 BASE_DIR = "E:/VISUALNOOBS_TD/Practica_2/anims/"
 
-#Just a test to try branches
+#Just a test to try branches, I'm creating this one from comand lines
 
 class CreateGifs:
     def __init__(self):
